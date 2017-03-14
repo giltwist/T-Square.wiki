@@ -20,7 +20,7 @@ This tool rotates the clicked block (if it can be rotated), as follows:
 * Left: Rotate based on clicked face
 * Right: Rotate based on face opposite clicked.
 
-Many blocks appear rotate in a set order regardless of the face clicked.
+Many blocks rotate in a set order regardless of the face clicked.
 
 ## Eye Dropper ![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemEyeDropper.png?raw=true)
 
