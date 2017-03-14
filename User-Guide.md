@@ -13,7 +13,7 @@ This tool nudges a block in space for those times when it's not convenient to ju
 * Sneak-Left: Push away from clicked face by 1 block, overriding the destination block
 * Sneak-Right: Pull towards clicked face by 1 block, overriding the destination block
 
-## Rotate Block https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemRotateBlock.png?raw=true
+## Rotate Block ![Rotate Block default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemRotateBlock.png?raw=true)
 
 This tool rotates the clicked block (if it can be rotated), as follows:
 
