@@ -28,8 +28,8 @@ This tool changes a block to a new material or block state using the saved infor
 
 * Left: Paint material (offhand overrides eye dropper)
 * Right: Paint block state (offhand overrides eye dropper)
-* Sneak-Left: Paint material (eye dropper only, PLANNED) 
-* Sneak-Right: Paint block state (eye dropper only, PLANNED)
+* Sneak-Left: Paint material (eye dropper only) 
+* Sneak-Right: Paint block state (eye dropper only)
 
 # Basic Shapes
 
