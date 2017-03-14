@@ -1,11 +1,11 @@
 # Utilities
 
 ## Reset All
-
+![Reset All default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemResetAll.png?raw=true)
 This tool resets any and all saved T-Square configuration data for the player. To prevent accidental use, it only activates with a sneak-right click.
 
 ## Move Block
-
+![Move Block default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemMoveBlock.png?raw=true)
 This tool nudges a block in space for those times when it's not convenient to just break and replace for whatever reason.  Activates as follows:
 
 * Left: Push away from clicked face by 1 block but only to air
@@ -13,8 +13,8 @@ This tool nudges a block in space for those times when it's not convenient to ju
 * Sneak-Left: Push away from clicked face by 1 block, overriding the destination block
 * Sneak-Right: Pull towards clicked face by 1 block, overriding the destination block
 
-## Eyedropper
-
+## Eye Dropper
+![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemEyeDropper.png?raw=true)
 This tool is used to examine blocks and save either their material or complete block state for use with other tools as follows:
 
 * Left: examine material
@@ -23,13 +23,13 @@ This tool is used to examine blocks and save either their material or complete b
 * Sneak-Right: save block state
 
 ## Paintbrush
+![Paintbrush default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemPaintbrush.png?raw=true)
+This tool changes a block to a new material or block state using the saved information from the *Eye Dropper* or whatever block is in the off-hand, as follows:
 
-This tool changes a block to a new material or block state using the saved information from the *Eyedropper* or whatever block is in the off-hand, as follows:
-
-* Left: Paint material (offhand overrides eyedropper)
-* Right: Paint block state (offhand overrides eyedropper)
-* Sneak-Left: Paint material (eyedropper only, PLANNED) 
-* Sneak-Right: Paint block state (eyedropper only, PLANNED)
+* Left: Paint material (offhand overrides eye dropper)
+* Right: Paint block state (offhand overrides eye dropper)
+* Sneak-Left: Paint material (eye dropper only, PLANNED) 
+* Sneak-Right: Paint block state (eye dropper only, PLANNED)
 
 # Basic Shapes
 
