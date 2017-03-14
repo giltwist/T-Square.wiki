@@ -13,6 +13,15 @@ This tool nudges a block in space for those times when it's not convenient to ju
 * Sneak-Left: Push away from clicked face by 1 block, overriding the destination block
 * Sneak-Right: Pull towards clicked face by 1 block, overriding the destination block
 
+## Rotate Block https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemRotateBlock.png?raw=true
+
+This tool rotates the clicked block (if it can be rotated), as follows:
+
+* Left: Rotate based on clicked face
+* Right: Rotate based on face opposite clicked.
+
+Many blocks appear rotate in a set order regardless of the face clicked.
+
 ## Eye Dropper ![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemEyeDropper.png?raw=true)
 
 This tool is used to examine blocks and save either their material or complete block state for use with other tools.  Note that a complete block state includes materials.  Use as follows:
