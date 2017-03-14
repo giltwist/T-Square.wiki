@@ -1,0 +1,1 @@
+T-Square (abbreviated as T<sup>2</sup>) Mod is a precision creative building tools for single player Forge (1.10.2) from a former dev of VoxelSniper. T-Square seeks to avoid all text commands for a fully mouse-driven experience. 
