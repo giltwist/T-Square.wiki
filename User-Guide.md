@@ -15,7 +15,7 @@ This tool nudges a block in space for those times when it's not convenient to ju
 
 ## Eye Dropper ![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemEyeDropper.png?raw=true)
 
-This tool is used to examine blocks and save either their material or complete block state for use with other tools as follows:
+This tool is used to examine blocks and save either their material or complete block state for use with other tools.  Note that a complete block state includes materials.  Use as follows:
 
 * Left: examine material
 * Right: examine block state
