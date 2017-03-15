@@ -22,14 +22,21 @@ This tool rotates the clicked block (if it can be rotated), as follows:
 
 Many blocks rotate in a set order regardless of the face clicked.
 
+## Block Info ![Block Info default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemBlockInfo.png?raw=true)
+
+This tool is used to examine blocks as follows:
+
+* Left: Examine material
+* Right: Examine block state.
+
 ## Eye Dropper ![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemEyeDropper.png?raw=true)
 
-This tool is used to examine blocks and save either their material or complete block state for use with other tools.  Note that a complete block state includes materials.  Use as follows:
+This tool saves either the material or complete block state for use with other tools.  Note that a complete block state includes materials.  Use as follows:
 
-* Left: examine material
-* Right: examine block state
-* Sneak-Left: save material
-* Sneak-Right: save block state
+* Left: Select material for placement
+* Right: Select block state for placement
+* Sneak-Left: Select material for replacement
+* Sneak-Right: Select material for replacement
 
 ## Paintbrush ![Paintbrush default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemPaintbrush.png?raw=true)
 
