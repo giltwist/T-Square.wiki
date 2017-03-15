@@ -77,7 +77,7 @@ This mode replaces all blocks EXCEPT the exact block state selected.  For exampl
 
 # Basic Shapes
 
-Coming Soon
+## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemCuboidCorners.png?raw=true)
 
 # Advanced Shapes
 
