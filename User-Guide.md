@@ -71,7 +71,7 @@ This mode replaces all blocks EXCEPT the selected replace material.  For example
 This mode replaces all blocks of the exact block state selected.  For example, if blue wool is selected, blue wool  would change, but orange wool would be untouched.  Keep in mind that block rotation is part of a block state.
 
 
-## Material Exclude (Sx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeSx.png)
+## Block State Exclude (Sx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeSx.png)
 
 This mode replaces all blocks EXCEPT the exact block state selected.  For example, if blue wool is selected, blue wool would not be changed but orange wool and glass would be.
 
