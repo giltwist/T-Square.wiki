@@ -47,6 +47,34 @@ This tool changes a block to a new material or block state using the saved infor
 * Sneak-Left: Paint material (eye dropper only) 
 * Sneak-Right: Paint block state (eye dropper only)
 
+# Replace Mode ![Replace Mode: All default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeAll.png)
+
+This item is placed in the offhand slot in order to tell shape tools which blocks should be replaced. By default, the item spawns in the the all mode, which replaces all blocks in within the shape.  Having no item in the offhand slot is equivalent to replace all. The following clicks change the Replace Mode:
+
+* Left: Material
+* Right: Block State
+* Sneak-Left: Material Exclude
+* Sneak-Right: Block State Exclude
+
+## Material (M) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeM.png)
+
+This mode replaces all blocks of the selected replace material.  For example, if wool is selected, both blue wool and orange wool would be replaced.
+
+
+## Material Exclude (Mx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeMx.png)
+
+This mode replaces all blocks EXCEPT the selected replace material.  For example, if wool is selected, blue wool would not be changed but spruce logs and air would be.
+
+
+## Block State (S) ![Replace Mode: S default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeS.png)
+
+This mode replaces all blocks of the exact block state selected.  For example, if blue wool is selected, blue wool  would change, but orange wool would be untouched.  Keep in mind that block rotation is part of a block state.
+
+
+## Material Exclude (Sx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/toggleReplaceModeSx.png)
+
+This mode replaces all blocks EXCEPT the exact block state selected.  For example, if blue wool is selected, blue wool would not be changed but orange wool and glass would be.
+
 # Basic Shapes
 
 Coming Soon
