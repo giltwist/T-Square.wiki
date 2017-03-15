@@ -79,6 +79,13 @@ This mode replaces all blocks EXCEPT the exact block state selected.  For exampl
 
 ## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemCuboidCorners.png?raw=true)
 
+This tool selects the entire cuboid region between two user-defined points as follows:
+
+* Left: Select points
+* Right: Clear points
+* Sneak-Left: Fill region with material
+* Sneak-Right: Fill region with block state
+
 # Advanced Shapes
 
 Coming Soon
