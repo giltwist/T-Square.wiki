@@ -2,7 +2,6 @@
 * Undo
 * Cube by center
 * Cuboid by two corners
-* Refactor item unlocalized names with TSquare prefix
 * Circle by center
 * Sphere by center
 * Line
