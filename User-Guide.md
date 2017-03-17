@@ -38,6 +38,8 @@ This tool saves either the material or complete block state for use with other t
 * Sneak-Left: Select material for replacement
 * Sneak-Right: Select material for replacement
 
+WARNING: It is intentionally possible to apply the blockstate to the wrong material by saving the blockstate first then saving a material then placing a complete blockstate.  This does not always work, but sometimes leads to interesting results.
+
 ## Paintbrush ![Paintbrush default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemPaintbrush.png?raw=true)
 
 This tool changes a block to a new material or block state using the saved information from the *Eye Dropper* or whatever block is in the off-hand. Note that offhand overrides use the block's default state.  Offhand overrides may not work with blocks that are placed from a separate item (such as cake item vs cakeblock item). Activations are as follows:
@@ -76,6 +78,16 @@ This mode replaces all blocks of the exact block state selected.  For example, i
 This mode replaces all blocks EXCEPT the exact block state selected.  For example, if blue wool is selected, blue wool would not be changed but orange wool and glass would be.
 
 # Basic Shapes
+
+## Square (Center) ![Square (Center) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSquareCenter.png?raw=true)
+
+This tool places a square with a "radius" (yes, I know squares don't have a radius, but I'll use that word a lot) equal to the tool's stack size, including the center block.  So, using a stack of 1 item gets you a 1x1 square, and a stack of 2 items gets you a 3x3 square (where the "radius" is the center block+1block to the edge of the square).  The orientation of the square depends on the face of the targeted block.  Use is as follows:
+
+* Left: Place square of material
+* Right: Place square of blockstate
+* Sneak-Left: Place square of material (but offset the center by one block in the direction of clicked face)
+* Sneak-Right: Place square of blockstate (but offset the center by one block in the direction of clicked face)
+
 
 ## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/itemCuboidCorners.png?raw=true)
 
