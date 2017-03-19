@@ -1,5 +1,4 @@
 * Square by center
-* Undo
 * Cube by center
 * Cuboid by two corners
 * Circle by center
