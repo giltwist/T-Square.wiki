@@ -1,3 +1,5 @@
+In a **rough** order of importance, the following is a list of upcoming features:
+
 * Square by center
 * Cube by center
 * Cuboid by two corners
