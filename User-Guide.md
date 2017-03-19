@@ -49,7 +49,14 @@ This tool changes a block to a new material or block state using the saved infor
 * Sneak-Left: Paint material (eye dropper only) 
 * Sneak-Right: Paint block state (eye dropper only)
 
-# Replace Mode ![Replace Mode: All default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeAll.png)
+WARNING: Paintbrush does not get logged to the undo queue.
+
+## Undo !(Undo default icon)[https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUndo.png?raw=true]
+
+This tool rolls back the player's most recent use of T-Square (if there is one). To prevent accidental use, it only activates with a sneak-right click.  Some tools are not logged to the undo queue, and will have a warning as such in this guide.  The undo queue is saved as text files in /config/T-Square/undo.  T-Square only deletes an item from this folder after performing the undo.  Server owners may wish to clear out old files from this folder periodically.
+
+# Modifiers
+## Replace Mode ![Replace Mode: All default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeAll.png)
 
 This item is placed in the offhand slot in order to tell shape tools which blocks should be replaced. By default, the item spawns in the the all mode, which replaces all blocks in within the shape.  Having no item in the offhand slot is equivalent to replace all. The following clicks change the Replace Mode:
 
@@ -58,24 +65,28 @@ This item is placed in the offhand slot in order to tell shape tools which block
 * Sneak-Left: Material Exclude
 * Sneak-Right: Block State Exclude
 
-## Material (M) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeM.png)
+### Material (M) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeM.png)
 
 This mode replaces all blocks of the selected replace material.  For example, if wool is selected, both blue wool and orange wool would be replaced.
 
 
-## Material Exclude (Mx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeMx.png)
+### Material Exclude (Mx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeMx.png)
 
 This mode replaces all blocks EXCEPT the selected replace material.  For example, if wool is selected, blue wool would not be changed but spruce logs and air would be.
 
 
-## Block State (S) ![Replace Mode: S default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeS.png)
+### Block State (S) ![Replace Mode: S default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeS.png)
 
 This mode replaces all blocks of the exact block state selected.  For example, if blue wool is selected, blue wool  would change, but orange wool would be untouched.  Keep in mind that block rotation is part of a block state.
 
 
-## Block State Exclude (Sx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeSx.png)
+### Block State Exclude (Sx) ![Replace Mode: M default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeSx.png)
 
 This mode replaces all blocks EXCEPT the exact block state selected.  For example, if blue wool is selected, blue wool would not be changed but orange wool and glass would be.
+
+## Eraser ![Eraser: All default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareEraserAll.png?raw=true)
+
+Works just like the equivalent Replace Mode modifier, but always places air.
 
 # Basic Shapes
 
