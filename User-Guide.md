@@ -94,7 +94,9 @@ Works just like the equivalent Replace Mode modifier, but always places air.
 
 # Basic Shapes
 
-## Square (Center) ![Square (Center) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSquareCenter.png?raw=true)
+These tools only take one click to fire and obey modifiers.  Square by Center is explained in detail.  Other basic shapes function the same way, but differ only in shape.
+
+## Square by Center ![Square by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSquareCenter.png?raw=true)
 
 This tool places a square with a "radius" (yes, I know squares don't have a radius, but I'll use that word a lot) equal to the tool's stack size, including the center block.  So, using a stack of 1 item gets you a 1x1 square, and a stack of 2 items gets you a 3x3 square (where the "radius" is the center block+1block to the edge of the square).  The orientation of the square depends on the face of the targeted block.  Use is as follows:
 
@@ -103,6 +105,14 @@ This tool places a square with a "radius" (yes, I know squares don't have a radi
 * Sneak-Left: Place square of material (but offset the center by one block in the direction of clicked face)
 * Sneak-Right: Place square of blockstate (but offset the center by one block in the direction of clicked face)
 
+## Circle by Center ![Circle by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCircleCenter.png?raw=true)
+
+## Cube by Center ![Cube by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCubeCenter.png?raw=true)
+
+## Sphere by Center ![Sphere by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSphereCenter.png?raw=true)
+
+
+# Advanced Shapes
 
 ## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCuboid2Corners.png?raw=true)
 
@@ -112,7 +122,3 @@ This tool selects the entire cuboid region between two user-defined points as fo
 * Right: Clear points
 * Sneak-Left: Fill region with material
 * Sneak-Right: Fill region with block state
-
-# Advanced Shapes
-
-Coming Soon
