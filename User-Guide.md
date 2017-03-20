@@ -104,7 +104,7 @@ This tool places a square with a "radius" (yes, I know squares don't have a radi
 * Sneak-Right: Place square of blockstate (but offset the center by one block in the direction of clicked face)
 
 
-## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCuboidCorners.png?raw=true)
+## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCuboid2Corners.png?raw=true)
 
 This tool selects the entire cuboid region between two user-defined points as follows:
 
