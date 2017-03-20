@@ -13,7 +13,7 @@ This tool nudges a block in space for those times when it's not convenient to ju
 * Sneak-Left: Push away from clicked face by 1 block, overriding the destination block
 * Sneak-Right: Pull towards clicked face by 1 block, overriding the destination block
 
-🔶 **WARNING: Move Block does not get logged to the undo queue.** 🔶
+**WARNING: Move Block does not get logged to the undo queue.** 
 
 ## Rotate Block ![Rotate Block default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareRotateBlock.png?raw=true)
 
@@ -24,7 +24,7 @@ This tool rotates the clicked block (if it can be rotated), as follows:
 
 Many blocks rotate in a set order regardless of the face clicked.
 
-WARNING: Rotate Block does not get logged to the undo queue.
+**WARNING: Rotate Block does not get logged to the undo queue.**
 
 ## Block Info ![Block Info default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareBlockInfo.png?raw=true)
 
@@ -42,7 +42,7 @@ This tool saves either the material or complete block state for use with other t
 * Sneak-Left: Select material for replacement
 * Sneak-Right: Select material for replacement
 
-WARNING: It is intentionally possible to apply the blockstate to the wrong material by saving the blockstate first then saving a material then placing a complete blockstate.  This does not always work, but sometimes leads to interesting results.
+**WARNING: It is intentionally possible to apply the blockstate to the wrong material by saving the blockstate first then saving a material then placing a complete blockstate.  This does not always work, but sometimes leads to interesting results.**
 
 ## Paintbrush ![Paintbrush default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquarePaintbrush.png?raw=true)
 
@@ -53,7 +53,7 @@ This tool changes a block to a new material or block state using the saved infor
 * Sneak-Left: Paint material (eye dropper only) 
 * Sneak-Right: Paint block state (eye dropper only)
 
-WARNING: Paintbrush does not get logged to the undo queue.
+**WARNING: Paintbrush does not get logged to the undo queue.**
 
 ## Undo !(Undo default icon)[https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUndo.png?raw=true]
 
