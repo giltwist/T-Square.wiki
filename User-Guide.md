@@ -114,6 +114,8 @@ This tool places a square with a "radius" (yes, I know squares don't have a radi
 
 # Advanced Shapes
 
+These tools require two or more clicks to activate, but still obey modifiers
+
 ## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCuboid2Corners.png?raw=true)
 
 This tool selects the entire cuboid region between two user-defined points as follows:
@@ -122,3 +124,7 @@ This tool selects the entire cuboid region between two user-defined points as fo
 * Right: Clear points
 * Sneak-Left: Fill region with material
 * Sneak-Right: Fill region with block state
+
+# Randomized Shapes
+
+Coming Soon
