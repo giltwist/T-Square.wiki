@@ -120,8 +120,8 @@ These tools require two or more clicks to activate, but still obey modifiers
 
 This tool selects the entire cuboid region between two user-defined points as follows:
 
-* Left: Select points
-* Right: Clear points
+* Left: Select 1st point
+* Right: Select 2nd point
 * Sneak-Left: Fill region with material
 * Sneak-Right: Fill region with block state
 
