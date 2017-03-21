@@ -92,6 +92,10 @@ This mode replaces all blocks EXCEPT the exact block state selected.  For exampl
 
 Works just like the equivalent Replace Mode modifier, but always places air.
 
+## Bucket
+
+Vanilla buckets can be used as a modifier too! Use an empty bucket in your offhand slot to only replace air.  Likewise, use a water or lava bucket to only change those fluids.
+
 # Basic Shapes
 
 These tools only take one click to fire and obey modifiers.  Square by Center is explained in detail.  Other basic shapes function the same way, but differ only in shape.
