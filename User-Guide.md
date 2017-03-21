@@ -131,7 +131,20 @@ This tool selects the entire cuboid region between two user-defined points as fo
 
 # Randomized Shapes
 
-Coming Soon
+## Blob ![Blob default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareBlob.png?raw=true)
+
+Some times, you just don't want to see the perfect lines of a cube or a sphere, such as when making a mountain.  The Blob tool provides these organic looking...well...blobs.  Starting with the targeted block, the block has a chance to "grow" outward one block in every direction determined by a Growth Percent each "turn."  The Blob tool goes through just enough growth turns to give your current blob a chance to reach it's maximum radius as determined by item stack size.  The illustration below should make this clearer.
+
+![Blob mechanics](https://github.com/giltwist/T-Square/blob/master/screenshots/Blob-mechanicspng.png?raw=true)
+
+The higher the Growth percent, the more likely it is the blob will grow.  Growth is displayed via the durability bar on your item stack.  At 100% growth, the Blob becomes a perfect double pyramid.  A growth around 30% is ideal for most uses.  At 5% growth, you'll be lucky to get even 2-3 blocks.
+
+Controls are as follows:
+
+* Left: Lower Growth Percent by 5 (min 5%)
+* Right: Raise Growth Percent by 5 (max 100%)
+* Sneak-Left: Fill region with material
+* Sneak-Right: Fill region with block state
 
 # Terraformers
 
