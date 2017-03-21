@@ -128,3 +128,11 @@ This tool selects the entire cuboid region between two user-defined points as fo
 # Randomized Shapes
 
 Coming Soon
+
+# Terraformers
+
+These tools do not place or replace blocks as the shape tools do.  Instead, these tools examine blocks in a region (usually sphere or circle) and make changes based upon what blocks are already there
+
+## Blend Sphere ![Blend Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareBlendSphere.png?raw=true)
+
+Coming Soon
