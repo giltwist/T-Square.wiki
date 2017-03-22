@@ -1,19 +1,11 @@
 In a **rough** order of importance, the following is a list of upcoming features:
 
-
-* Cube by center
-* Cuboid by two corners
-* Circle by center
-* Sphere by center
-* Line
-* Blob
-* Splatter Circle
-* Splatter Sphere
-* Blend
-* Server-side permissions
-* Triangle by 3 points
 * Erode
 * Grow
 * Up
 * Hollow
+* Splatter Circle
+* Splatter Sphere
+* Server-side permissions
+* Triangle by 3 points
 * Circle by 3 points
