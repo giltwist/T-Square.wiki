@@ -154,8 +154,8 @@ These tools do not place or replace blocks as the shape tools do.  Instead, thes
 
 This tool causes each block in a stack size radius sphere from the targeted block to examine the 8 neighboring blocks.  If any neighboring blockstate occurs more frequently than everything else, the block changes to match that neighbor.  Controls are as follows:
 
-* Left: Air can be the most common block; water can't.  (Usually makes things grow)
-* Right: Neither air nor water can be the most common block. (Usually makes things shrink)
+* Left: Air can be the most common block; water can't.  (Usually makes things shrink)
+* Right: Neither air nor water can be the most common block. (Usually makes things grow)
 * Sneak-Left: Both air and water can be the most common block.
 * Sneak-Right: Water can be the most common block; air can't.
 
