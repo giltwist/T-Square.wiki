@@ -152,7 +152,7 @@ These tools do not place or replace blocks as the shape tools do.  Instead, thes
 
 ## Blend Sphere ![Blend Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareBlendSphere.png?raw=true)
 
-This tool causes each block in a stack size radius sphere from the targeted block to examine the 8 neighboring blocks.  If any neighboring blockstate occurs more frequently than everything else, the block changes to match that neighbor.  Controls are as follows:
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 26 (including diagonals) neighboring blocks.  If any neighboring blockstate occurs more frequently than everything else, the block changes to match that neighbor.  Controls are as follows:
 
 * Left: Air can be the most common block; water can't.  (Usually makes things shrink)
 * Right: Neither air nor water can be the most common block. (Usually makes things grow)
@@ -160,3 +160,40 @@ This tool causes each block in a stack size radius sphere from the targeted bloc
 * Sneak-Right: Water can be the most common block; air can't.
 
 Note: By default, lava cannot be the most common block, but putting a Lava Bucket in your offhand slot allows it.
+
+## Smooth ![Smooth default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSmooth.png?raw=true)
+
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 6 (no diagonals) neighboring blocks in order to delete stray blocks and fill small gaps.  Controls are as follows:
+
+* Left: More likely to change blocks. Removes blocks if at least 4 neighbors are air.  Fills air if at least 3 of the same material nearby.  
+* Right: Recommended setting.  Removes blocks if at least 5 neighbors are air.  Fills air if at least 4 of the same material nearby.
+
+NOTE: This tool works best when working in areas with very few materials.
+
+## Fill ![Fill default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareFill.png?raw=true)
+
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 6 (no diagonals) neighboring blocks in order to fill gaps.  Controls are as follows:
+
+* Left: Fills air if at least 3 of the same material nearby.  
+* Right: Fills air if at least 4 of the same material nearby.
+
+NOTE: This tool works best when working in areas with very few materials.
+
+## Melt ![Melt default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareMelt.png?raw=true)
+
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 6 (no diagonals) neighboring blocks in order to delete unwanted blocks.  Controls are as follows:
+
+* Left: Removes blocks if at least ANY neighbors are air.  Terrain appears to move down. 
+* Right: Recommended setting.  Removes blocks if at least 2 neighbors are air.  Terrain appears to move away from user.
+
+NOTE: This tool works best when working in areas with very few materials.
+
+
+## Grow ![Grow default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareGrow.png?raw=true)
+
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 6 (no diagonals) neighboring blocks in order to expand existing terrain.  Controls are as follows:
+
+* Left: Fills air if ANY neighbors are blocks.  Terrain appears to move up. 
+* Right: Recommended setting.  Fills air if at least 2 neighbors are the same block.  Terrain appears to move toward from user.
+
+NOTE: This tool works best when working in areas with very few materials.
