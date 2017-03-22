@@ -152,4 +152,11 @@ These tools do not place or replace blocks as the shape tools do.  Instead, thes
 
 ## Blend Sphere ![Blend Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareBlendSphere.png?raw=true)
 
-Coming Soon
+This tool causes each block in a stack size radius sphere from the targeted block to examine the 8 neighboring blocks.  If any neighboring blockstate occurs more frequently than everything else, the block changes to match that neighbor.  Controls are as follows:
+
+* Left: Air can be the most common block; water can't.  (Usually makes things grow)
+* Right: Neither air nor water can be the most common block. (Usually makes things shrink)
+* Sneak-Left: Both air and water can be the most common block.
+* Sneak-Right: Water can be the most common block; air can't.
+
+Note: By default, lava cannot be the most common block, but putting a Lava Bucket in your offhand slot allows it.
