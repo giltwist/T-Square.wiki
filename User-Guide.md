@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Utilities
 
 ## Reset All ![Reset All default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareResetAll.png?raw=true)
