@@ -1,6 +1,5 @@
 In a **rough** order of importance, the following is a list of upcoming features:
 
-* Fill-down
 * Up
 * Splatter Circle
 * Splatter Sphere
