@@ -98,7 +98,7 @@ Vanilla buckets can be used as a modifier too! Use an empty bucket in your offha
 
 # Basic Shapes
 
-These tools only take one click to fire and obey modifiers.  Square by Center is explained in detail.  Other basic shapes function the same way, but differ only in shape.
+These tools only take one click to fire and obey modifiers.  Square by Center is explained in detail.  Most other basic shapes function the same way, but differ only in shape.
 
 ## Square by Center ![Square by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSquareCenter.png?raw=true)
 
@@ -114,6 +114,15 @@ This tool places a square with a "radius" (yes, I know squares don't have a radi
 ## Cube by Center ![Cube by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareCubeCenter.png?raw=true)
 
 ## Sphere by Center ![Sphere by Center default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSphereCenter.png?raw=true)
+
+## Overlay ![Overlay default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareOverlay.png?raw=true)
+
+This tool is closely related to the Circle by Center tool, with one major exception - it doesn't necessarily make a solid circle.  Overlay finds the first non-air block at an equal or lower height (to a maximum of 10 blocks lower) for each x and z within the circle's radius.  The top 1 or 3 (depending on click) in each column get changed.  Additionally, the overlay always does a horizontal circle, regardless of face clicked.    Use is as follows:
+
+* Left: Change material of top (not higher than target block) 1 block in each column
+* Right: Change blockstate of top 1 block in each column
+* Sneak-Left: Change material of top 3 blocks in each column
+* Sneak-Right: Change blockstate of top 3 blocks in each column
 
 
 # Advanced Shapes
