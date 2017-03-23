@@ -150,10 +150,11 @@ The higher the Growth percent, the more likely it is the blob will grow.  Growth
 
 Controls are as follows:
 
-* Left: Lower Growth Percent by 5 (min 5%)
-* Right: Raise Growth Percent by 5 (max 100%)
-* Sneak-Left: Fill region with material
-* Sneak-Right: Fill region with block state
+* Left: Fill region with material
+* Right: Fill region with block state
+* Sneak-Left: Lower Growth Percent by 5 (min 5%)
+* Sneak-Right: Raise Growth Percent by 5 (max 100%)
+
 
 # Terraformers
 
