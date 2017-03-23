@@ -94,7 +94,7 @@ Works just like the equivalent Replace Mode modifier, but always places air.
 
 ## Bucket
 
-Vanilla buckets can be used as a modifier too! Use an empty bucket in your offhand slot to only replace air.  Likewise, use a water or lava bucket to only change those fluids.
+Vanilla buckets can be used as a modifier too! Use an empty bucket in your offhand slot to only replace air.  Likewise, use a water or lava bucket to only change those fluids.  A milk bucket tells T-Square to replace anything that is NOT air.
 
 # Basic Shapes
 
