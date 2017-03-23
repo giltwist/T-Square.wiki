@@ -124,6 +124,14 @@ This tool is closely related to the Circle by Center tool, with one major except
 * Sneak-Left: Change material of top 3 blocks in each column
 * Sneak-Right: Change blockstate of top 3 blocks in each column
 
+## Fill Down ![Fill Down default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareFillDown.png?raw=true)
+
+This tool is closely related to the Circle by Center tool, with one major exception - it fills the entire cylinder with that circle as it's top.  Additionally, the overlay always does a horizontal circle, regardless of face clicked.    Use is as follows:
+
+* Left: Change material
+* Right: Change blockstate
+
+**WARNING: It is highly recommended to use a modifier with this tool.** Empty bucket is particularly useful
 
 # Advanced Shapes
 
