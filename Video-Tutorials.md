@@ -1,3 +1,3 @@
-[https://www.youtube.com/watch?v=YQm76kHkbw8](Episode 1 - Basics)
+[Episode 1 - Basics](https://www.youtube.com/watch?v=YQm76kHkbw8)
 
-[https://www.youtube.com/watch?v=vN3eJBJLjaY](Episode 2 - Move & Rotate)
+[Episode 2 - Move & Rotate](https://www.youtube.com/watch?v=vN3eJBJLjaY)
