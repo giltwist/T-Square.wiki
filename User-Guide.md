@@ -66,7 +66,7 @@ This tool changes a block to a new material or block state using the saved infor
 
 ## Color Wheel ![Color Wheel default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareColorWheel.png?raw=true)
 
-This tool tinkers with the block state.  It is ideal for working with colored wool or stained clay when you have yellow but want blue.  Activates as follows:
+This tool tinkers with the block state.  It is ideal for working with colored wool or stained clay when you have yellow but want blue.  However the results can be somewhat unpredictable, so caution is advised.  Activates as follows:
 
 * Left: Lower the metadata value of the block by one.  Wraps from 0 to 15 if the block has a blockstate there.
 * Right: Increase the metadata value of the block by one.  Officially wraps from 15 to 0, but many blocks with fewer than 16 blockstates still wrap properly.
