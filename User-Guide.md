@@ -64,6 +64,17 @@ This tool changes a block to a new material or block state using the saved infor
 
 **WARNING: Paintbrush does not get logged to the undo queue.**
 
+## Color Wheel ![Color Wheel default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareColorWheel.png?raw=true)
+
+This tool tinkers with the block state.  It is ideal for working with colored wool or stained clay when you have yellow but want blue.  Activates as follows:
+
+* Left: Lower the metadata value of the block by one.  Wraps from 0 to 15 if the block has a blockstate there.
+* Right: Increase the metadata value of the block by one.  Officially wraps from 15 to 0, but many blocks with fewer than 16 blockstates still wrap properly.
+* Sneak-Left: Set the metadata value of the block to 0.  This is likely the default blockstate but not always.
+* Sneak-Right: Set the metadata value of the block to 15.  If the block does not have a full 16 blockstates, this may not work.
+
+**WARNING: Color Wheel does not get logged to the undo queue.** 
+
 ## Undo ![Undo default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUndo.png?raw=true)
 
 This tool rolls back the player's most recent use of T-Square (if there is one). To prevent accidental use, it only activates with a sneak-left click.  Some tools are not logged to the undo queue, and will have a warning as such in this guide.  The undo queue is saved as text files in /config/T-Square/undo.  The Undo tool deletes these files after an undo is completed or when the undo is more than an hour old.
