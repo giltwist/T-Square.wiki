@@ -176,6 +176,18 @@ Controls are as follows:
 * Sneak-Left: Lower Growth Percent by 5 (min 5%)
 * Sneak-Right: Raise Growth Percent by 5 (max 100%)
 
+## Splatter Sphere ![Splatter Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSplatterSphere.png?raw=true)
+
+Works similar to the Sphere by Center too, but places blocks randomly within the sphere based on a growth percentage.  The higher the Growth percent, the more dense the sphere.  Growth is displayed via the durability bar on your item stack.  A growth around 30% is ideal for most uses.  At 5% growth, you'll be lucky to get even 2-3 blocks.  The other Splatter tools work in the same fashion, just with different basic shapes. Controls are as follows:
+
+* Left: Fill region with material
+* Right: Fill region with block state
+* Sneak-Left: Lower Growth Percent by 5 (min 5%)
+* Sneak-Right: Raise Growth Percent by 5 (max 100%)
+
+## Splatter Circle ![Splatter Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSplatterCircle.png?raw=true)
+
+## Splatter Overlay ![Splatter Sphere default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareSplatterOverlay.png?raw=true)
 
 # Terraformers
 
