@@ -15,6 +15,15 @@ This tool nudges a block in space for those times when it's not convenient to ju
 
 **WARNING: Move Block does not get logged to the undo queue.** 
 
+## Up ![Up default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUp.png?raw=true)
+
+This tool nudges places a block stacksize blocks directly over your head for when you need a mid-air target.  Up obeys modifiers.
+
+* Left: Place material only
+* Right: Place complete Blockstate
+
+**WARNING: Up does not get logged to the undo queue.** 
+
 ## Rotate Block ![Rotate Block default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareRotateBlock.png?raw=true)
 
 This tool rotates the clicked block (if it can be rotated), as follows:
@@ -58,6 +67,10 @@ This tool changes a block to a new material or block state using the saved infor
 ## Undo ![Undo default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUndo.png?raw=true)
 
 This tool rolls back the player's most recent use of T-Square (if there is one). To prevent accidental use, it only activates with a sneak-left click.  Some tools are not logged to the undo queue, and will have a warning as such in this guide.  The undo queue is saved as text files in /config/T-Square/undo.  The Undo tool deletes these files after an undo is completed or when the undo is more than an hour old.
+
+## Load Area ![Load Area default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareLoadArea.png?raw=true)
+
+This tool forces your client to re-render the targeted chunk on a sneak-left click.  Useful when working with lots of very large snipes that may occasionally cause your client to stop rendering changes to a chunk.
 
 # Modifiers
 ## Replace Mode ![Replace Mode: All default icon](https://raw.githubusercontent.com/giltwist/T-Square/master/src/main/resources/assets/tsquare/textures/items/tsquareReplaceModeAll.png)
