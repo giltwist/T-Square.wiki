@@ -1,6 +1,8 @@
 **Full compatibility**
 
+* Biomes o' Plenty
 * Cooking for Blockheads
+* EnderIO
 * Extra Utilities
 * Flat Colored Blocks
 * Harvestcraft
@@ -8,6 +10,7 @@
 * Optifine
 * PixelCam
 * Quark
+* Tinker's Construct
 
 **Compatible with lost functionality**
 
