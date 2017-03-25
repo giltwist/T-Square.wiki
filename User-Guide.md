@@ -75,6 +75,12 @@ This tool tinkers with the block state.  It is ideal for working with colored wo
 
 **WARNING: Color Wheel does not get logged to the undo queue.** 
 
+## Green Thumb ![Green Thumb default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareGreenThumb.png?raw=true)
+
+This tool applies bonemeal to every growable thing within stack size radius of the targeted block upon a right click.   Results tend to be better with more clicks of smaller size than of fewer clicks of larger size.
+
+**WARNING: Green Thumb does not get logged to the undo queue.** 
+
 ## Undo ![Undo default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareUndo.png?raw=true)
 
 This tool rolls back the player's most recent use of T-Square (if there is one). To prevent accidental use, it only activates with a sneak-left click.  Some tools are not logged to the undo queue, and will have a warning as such in this guide.  The undo queue is saved as text files in /config/T-Square/undo.  The Undo tool deletes these files after an undo is completed or when the undo is more than an hour old.
