@@ -10,6 +10,7 @@
 * Optifine
 * PixelCam
 * Quark
+* Storage Drawers
 * Tinker's Construct
 
 **Compatible with lost functionality**
