@@ -141,7 +141,7 @@ This tool places a square with a "radius" (yes, I know squares don't have a radi
 
 ## Overlay ![Overlay default icon](https://github.com/giltwist/T-Square/blob/master/src/main/resources/assets/tsquare/textures/items/tsquareOverlay.png?raw=true)
 
-This tool is closely related to the Circle by Center tool, with one major exception - it doesn't necessarily make a solid circle.  Overlay finds the first non-air block at an equal or lower height (to a maximum of 10 blocks lower) for each x and z within the circle's radius.  The top 1 or 3 (depending on click) in each column get changed.  Additionally, the overlay always does a horizontal circle, regardless of face clicked.    Use is as follows:
+This tool is closely related to the Circle by Center tool, with one major exception - it doesn't necessarily make a solid circle.  Overlay finds the first non-air block at an equal or lower height (to a maximum of 10 blocks lower) for each x and z within the circle's radius.  The top 1 or 3 (depending on click) in each column get changed.  Additionally, the overlay always does a horizontal circle, regardless of face clicked.  If you put a sapling in your offhand slot, overlay moves upward rather than downward.  This is good for saplings and snowtiles.    Use is as follows:
 
 * Left: Change material of top (not higher than target block) 1 block in each column
 * Right: Change blockstate of top 1 block in each column
