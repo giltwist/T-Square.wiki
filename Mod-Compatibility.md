@@ -12,6 +12,7 @@
 * Quark
 * Railcraft
 * Storage Drawers
+* Thut's Elevators
 * Tinker's Construct
 
 **Compatible with limited functionality**
@@ -19,6 +20,7 @@
 * Chisels & Bits: Cannot place, sees all C&B blocks as same for replace
 * Decocraft: Always places creeper prop, sees all props as same for replace
 * Immersive Engineering:  Mostly works, but some of the multiblock items (like the tesla coil) are a bit weird
+* Malisis Doors: Sort of works, but doors (including vanilla doors) tend to crash nearby players at the moment of change. Recommend placing doors on editing blacklist.
 * Project Red (and probably anything based on Forge Multipart): Cannot place, sees all multipart blocks as same for replace
 
 **Not compatible**
