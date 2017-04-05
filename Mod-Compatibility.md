@@ -19,6 +19,8 @@
 
 **Compatible with limited functionality**
 
+* Bibliocraft - mostly works, but sometimes block rotation is lost.
+* Botania - mostly works, but sometimes block rotation is lost
 * Chisels & Bits: Cannot place, sees all C&B blocks as same for replace
 * Decocraft: Always places creeper prop, sees all props as same for replace
 * Immersive Engineering:  Mostly works, but some of the multiblock items (like the tesla coil) are a bit weird
