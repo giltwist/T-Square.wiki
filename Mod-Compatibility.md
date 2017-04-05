@@ -1,6 +1,7 @@
 **Full compatibility**
 
 * Biomes o' Plenty
+* Chisel
 * Cooking for Blockheads
 * EnderIO
 * Extra Utilities
@@ -14,6 +15,7 @@
 * Storage Drawers
 * Thut's Elevators
 * Tinker's Construct
+* Xtones
 
 **Compatible with limited functionality**
 
