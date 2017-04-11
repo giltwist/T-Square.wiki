@@ -7,3 +7,9 @@ You (or a server admin for multiplayer) need to add your username to the userWhi
 3. Then, look for a folder called "T-Square"
 4. Then, look for a file called "userWhitelist.txt" (if it does not exist, it will be created the first time you start your world/server)
 5. Open the file, and add your username on a new line.
+
+# It crashes every time I do stuff to doors
+
+Minecraft has always treated doors a bit differently than other blocks.  Generally, your world will be safe, but the client gets confused when half of the door is there, but the other half isn't.  This causes nearby players to crash.  Upon reconnecting, the remaining half of doors will generally have been converted to air.  In future versions of T-Square, there will be a black list feature that will enable server admins to prevent T-Square from placing or replacing doors.
+
+
