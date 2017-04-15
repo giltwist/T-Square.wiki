@@ -1,6 +1,6 @@
 # General Tips
 
-##Brush size
+## Brush size
 
 Most tools use the stack size to determine how big of an area that they should change.  While mods like JEI make it possible to spawn in more of an item fairly easily, T-Square has a shortcut.  Using the scroll-wheel while sneaking allows you to change the stack size of any T-Square tool that uses stack size in its calculations.
 
