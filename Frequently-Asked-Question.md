@@ -16,3 +16,6 @@ Minecraft has always treated doors a bit differently than other blocks.  General
 
 Chances are, it is in your block blacklist.
 
+# In single player, it gets stuck at "building terrain"
+
+The most common cause of this is that you've deleted some mods after making a world.  For whatever reason, they have not properly been un-registered with Forge, and T-Square gets confused about whether or not they should be blacklisted.  Either clear your block black list or start a new world.
