@@ -12,7 +12,7 @@ You (or a server admin for multiplayer) need to add your username to the userWhi
 
 Minecraft has always treated doors a bit differently than other blocks.  Generally, your world will be safe, but the client gets confused when half of the door is there, but the other half isn't.  This causes nearby players to crash.  Upon reconnecting, the remaining half of doors will generally have been converted to air.  Sever admins can use the block black list feature to prevent T-Square from placing or replacing doors (or any other block, for that matter).
 
-# No matter what I do, T-Square won't let me edit <type of block>
+# No matter what I do, T-Square won't let me edit [type of block]
 
 Chances are, it is in your block blacklist.
 
