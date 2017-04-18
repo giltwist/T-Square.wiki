@@ -1,3 +1,3 @@
-![](https://github.com/giltwist/T-Square/blob/master/screenshots/TSquare-Logo.png?raw=true)
+![](https://github.com/giltwist/T-Square/blob/1.10.2/screenshots/TSquare-Logo.png?raw=true)
 
 T-Square (abbreviated as T<sup>2</sup>) Mod is a precision creative building tools for Forge (1.10.2 & 1.11.2) from a [former dev of VoxelSniper](https://www.youtube.com/watch?v=2so9UpJ-eRY). T-Square seeks to avoid all text commands for a fully mouse-driven experience. My main goal is to make a version of [VoxelSniper](https://github.com/TVPT/VoxelSniper) that can be used in [Vivecraft](www.vivecraft.org).  While T-Square will never be able to reproduce 100% of the VoxelSniper experience, because of the interface differences, my mod should be very familiar to anyone who used the original Bukkit plugin.
