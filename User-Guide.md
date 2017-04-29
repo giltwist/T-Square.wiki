@@ -182,12 +182,30 @@ This tool is closely related to the Circle by Center tool, with one major except
 
 These tools require two or more clicks to activate, but still obey modifiers
 
+## Circle (3 Points) ![Circle (3 Points) default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareCircle3Points.png?raw=true)
+
+This tool fills the circle that passes through all three user-defined points (assuming the points are non-colinear).  The tool works best on the cardinal planes, but can work on any 3 reasonable points.
+
+* Left: Add point (will delete oldest point to make room for new point if more than 3 selected)
+* Right: Clear points
+* Sneak-Left: Fill region with material
+* Sneak-Right: Fill region with block state
+
 ## Cuboid (2 Corners) ![Cuboid (2 Corners) default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareCuboid2Corners.png?raw=true)
 
 This tool selects the entire cuboid region between two user-defined points as follows:
 
 * Left: Select 1st point
 * Right: Select 2nd point
+* Sneak-Left: Fill region with material
+* Sneak-Right: Fill region with block state
+
+## Triangle (3 Corners) ![Triangle (3 Corners) default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareTriangle3Corners.png?raw=true)
+
+This tool fills the triangle that has all three user-defined points (assuming the points are non-colinear).  The tool works best on the cardinal planes, but can work on any 3 reasonable points.
+
+* Left: Add point (will delete oldest point to make room for new point if more than 3 selected)
+* Right: Clear points
 * Sneak-Left: Fill region with material
 * Sneak-Right: Fill region with block state
 
