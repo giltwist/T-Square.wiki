@@ -21,6 +21,15 @@ This tool nudges a block in space for those times when it's not convenient to ju
 
 **WARNING: Move Block does not get logged to the undo queue.** 
 
+## Delete ![Delete default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareDelete.png?raw=true)
+
+This tool acts as a quick delete for any block not on the global blacklist.
+
+* Left: Delete one block at a time
+* Right: Delete blocks so long as button is held.
+
+**WARNING: Move Block does not get logged to the undo queue.** 
+
 ## Up ![Up default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareUp.png?raw=true)
 
 This tool nudges places a block stacksize blocks directly over your head for when you need a mid-air target.  Up obeys modifiers.
