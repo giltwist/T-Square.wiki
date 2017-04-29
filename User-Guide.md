@@ -28,7 +28,7 @@ This tool acts as a quick delete for any block not on the global blacklist.
 * Left: Delete one block at a time
 * Right: Delete blocks so long as button is held.
 
-**WARNING: Move Block does not get logged to the undo queue.** 
+**WARNING: Delete does not get logged to the undo queue.** 
 
 ## Up ![Up default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareUp.png?raw=true)
 
