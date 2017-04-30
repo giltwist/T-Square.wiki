@@ -57,6 +57,14 @@ This tool is used to examine blocks as follows:
 * Left: Examine material
 * Right: Examine block state.
 
+## Ruler ![Ruler default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareRuler.png?raw=true)
+
+This tool is used to examine the distance between two blocks:
+
+* Left: Pick first block
+* Right: Pick second block
+* Sneak-Left/Right: Measure
+
 ## Eye Dropper ![Eye Dropper default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareEyeDropper.png?raw=true)
 
 This tool saves either the material or complete block state for use with other tools.  Note that a complete block state includes materials.  Having a water or lava bucket in your offhand allows you to select water and lava for place/replace.  Note that flowing fluids can be finicky.  It is generally better to use water bucket offhand replace than set water as your replace material.  Use as follows:
