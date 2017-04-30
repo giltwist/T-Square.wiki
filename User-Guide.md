@@ -178,6 +178,15 @@ This tool is closely related to the Circle by Center tool, with one major except
 
 **WARNING: It is highly recommended to use a modifier with this tool.** Empty bucket is particularly useful
 
+## Hollow ![Hollow default icon](https://github.com/giltwist/T-Square/blob/1.10.2/src/main/resources/assets/tsquare/textures/items/tsquareHollow.png?raw=true)
+
+This tool selects all blocks on the interior of an object within the spherical region around the target block.  This tool works particularly well with the Eraser: All modifier to actually hollow out the interior as the name suggests.  Be cautious when using around materials that can fall, such as sand.
+
+* Left: Place material, target blocks that DO NOT touch air.
+* Right: Place blockstate, target blocks that DO NOT touch air.
+* Sneak-Left: Place material, target blocks that DO NOT touch air, water, or lava.
+* Sneak-Right: Place blockstate, target blocks that DO NOT touch air, water, or lava.
+
 # Advanced Shapes
 
 These tools require two or more clicks to activate, but still obey modifiers
