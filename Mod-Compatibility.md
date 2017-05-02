@@ -3,6 +3,7 @@
 * Biomes o' Plenty
 * Chisel
 * Cooking for Blockheads
+* DaFlight (Highly recommended)
 * EnderIO
 * Extra Utilities
 * Flat Colored Blocks
