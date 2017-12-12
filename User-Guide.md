@@ -149,6 +149,10 @@ Works just like the equivalent Replace Mode modifier, but always places air.
 
 Vanilla buckets can be used as a modifier too! Use an empty bucket in your offhand slot to only replace air.  Likewise, use a water or lava bucket to only change those fluids.  A milk bucket tells T-Square to replace anything that is NOT air.
 
+## Axes
+
+If you put any axe (some modded axes that aren't actually called an axe might not work) in your offhand slot, it will delete all log blocks (again, possibly excluding modded logs that aren't called logs in the code) within the tool's area.  Great for terraforming
+
 # Basic Shapes
 
 These tools only take one click to fire and obey modifiers.  Square by Center is explained in detail.  Most other basic shapes function the same way, but differ only in shape.
